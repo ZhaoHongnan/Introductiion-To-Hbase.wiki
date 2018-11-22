@@ -12,7 +12,7 @@ rowkey是行的唯一标示，同样不具有数据类型，按照字典顺序�
 ## 6.单元（cell）
 Hbase中存储数据的最小单位。每个单元数据都具有一个写入时的时间戳，不同版本的值按照时间戳排序，这样最新版本的数据总可以先读到。单元中数据value被赋值之后可以由rowkey，列族，列和时间戳查询。
 # 二、Master节点与Regionserver节点
-## 1.Hbase采用与Mapreduce和HDFS相同的主从模式，一个master节点协调管理一个或多个regionserver。
-## 2.master负责分片region到regionserver
+### 1.Hbase采用与Mapreduce和HDFS相同的主从模式，一个master节点协调管理一个或多个regionserver。
+### 2.master负责分片region到regionserver
 
 
